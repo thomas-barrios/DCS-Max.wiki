@@ -1,5 +1,3 @@
-# Test Results
-
 This page consolidates user test results.
 
 Please follow [test-result-template.md](test-result-template.md) for test results publishing, and add a summary on the table bellow.
