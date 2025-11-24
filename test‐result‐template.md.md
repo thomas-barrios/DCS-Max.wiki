@@ -4,7 +4,7 @@
 
 Describes the setting, configuration, or variation being tested. Ideally isolating one factor at time.
 
-### Sofware and Hardware
+## Sofware and Hardware
 
 Describes the software and hardware used on the test. Test results vary widely on software and hardware variations.
 
