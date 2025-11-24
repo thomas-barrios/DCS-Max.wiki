@@ -16,8 +16,6 @@ Describes how the test was performed, what was isolated, intercurrences during t
 
 Presents the test results, showing data according to what is being tested. Ideally the test should record data independently of the observer, on an automated basis, but test recording dependent on the observer, like print screen, annotations, are also valid.
 
-## Comparison
-
 Comparison of the data on with variation and control run.
 
 ## Conclusion
